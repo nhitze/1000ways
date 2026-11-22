@@ -25,7 +25,22 @@ photos are copied or hot-linked.
 
 ## Run it
 
-Any static file server works — there is no backend:
+The site is static; nginx serves it from a container. The checked-in
+`compose.yaml` mounts the repository read-only and maps `${LAN_IP}:${APP_PORT}:80`.
+With the supplied `.env` (`LAN_IP=192.168.0.77`, `APP_PORT=8100`):
+
+```bash
+docker compose up -d
+# http://192.168.0.77:8100/ — public URL: https://bottle.pked.de
+docker compose ps
+docker compose down          # stop it again
+```
+
+Unicornery tracks this directory as the adopted project `1000ways` and owns the
+port reservation; don't change the port here without updating it there too.
+`.env` is deliberately git-ignored.
+
+For a quick local check without Docker, any static file server also works:
 
 ```bash
 python3 -m http.server 8000
