@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Minimal line style 019: Schere / Scissors</title>
+  <desc id="desc">Sparse original line drawing: a bottle, a cap and a pair of scissors.</desc>
+  <rect width="640" height="360" fill="#f6f1e3"/>
+  <text x="40" y="118" font-family="Newsreader, Georgia, serif" font-size="88" font-weight="700" fill="#d8cdb8">019</text>
+
+  <!-- bottle -->
+  <path d="M300 320V146Q300 130 316 126H352Q368 130 368 146V320" fill="none" stroke="#191510" stroke-width="3" stroke-linecap="round"/>
+  <path d="M298 104H370V126H298Z" fill="#c8891c" fill-opacity="0.25" stroke="#191510" stroke-width="3"/>
+  <path d="M306 126v6M320 126v6M334 126v6M348 126v6M362 126v6" stroke="#191510" stroke-width="2"/>
+
+  <!-- scissors -->
+  <path d="M236 160L324 104M236 160L326 118" stroke="#191510" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="236" cy="160" r="4" fill="#f6f1e3" stroke="#191510" stroke-width="2.5"/>
+  <circle cx="176" cy="136" r="16" fill="none" stroke="#191510" stroke-width="2.5"/>
+  <circle cx="176" cy="196" r="16" fill="none" stroke="#191510" stroke-width="2.5"/>
+  <path d="M192 146L236 160M192 186L236 160" stroke="#191510" stroke-width="2.5"/>
+
+  <text x="40" y="300" font-family="Source Sans 3, Arial, sans-serif" font-size="18" font-weight="600" fill="#191510">Schere / Scissors</text>
+  <text x="40" y="326" font-family="Source Sans 3, Arial, sans-serif" font-size="13" fill="#6f6353">Fummelig / Fiddly · Kuriosität, kein Ratgeber</text>
+</svg>

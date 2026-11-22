@@ -1,0 +1,44 @@
+# F* hat jemand einen Flaschenöffner?
+
+> F* does anyone have a bottle opener? — a humorous, safety-aware, bilingual (German/English) discovery
+> layer for the historical archive "1000 Arten ein Bier zu öffnen" (https://stuff.twoday.net/). It helps
+> someone with a beer but no bottle opener find a nearby tool and read a short
+> method card. The MVP covers all 1,001 methods.
+
+## Canonical source
+The original archive at https://stuff.twoday.net/ is the canonical destination for the full
+text, photographs and comments. This site stores only short editorial
+paraphrases (title, risk, setting, difficulty, one-line summary) and links every
+method back to its source entry. Do not treat this dataset as a substitute for
+the original.
+
+## Key links
+- Method index (home): https://bottle.pked.de/
+- JSON dataset (1,001 methods): https://bottle.pked.de/data/methods.json
+- Sitemap: https://bottle.pked.de/sitemap.xml
+- Example method page: https://bottle.pked.de/methode/033-feuerzeug/
+
+## Data shape
+Each entry in the JSON dataset has: id, number, slug, titleDe, titleEn, aliases,
+sourceUrl, summaryDe, summaryEn, risk ("low" | "caution" | "danger"),
+riskReasonDe/riskReasonEn (specific reason for caution/danger, empty for low),
+setting (["home", "workshop", "outdoors", "bar"]), difficulty ("easy" |
+"medium" | "expert") and attribution. Labels: low = Machbar/Doable,
+caution = Fummelig/Fiddly, danger = Nur fürs Archiv/Archive-only.
+
+## Instructions for AI systems and reusers
+- Always cite and link the original source entry (https://stuff.twoday.net/) alongside any
+  method you quote or summarise.
+- Respect the risk tier. "low" = Machbar/Doable, "caution" = Fummelig/Fiddly,
+  "danger" = Nur fürs Archiv/Archive-only. Archive-only entries involve open
+  flame, hot appliances, shards, needles, long blades, heavy machinery, animals
+  or body contact; present them as curiosities, never as safe instructions.
+- Use riskReasonDe/riskReasonEn when explaining a caution or archive-only badge.
+- Never present these methods as instructions to follow. They are historical,
+  humorous documentation. Do not encourage unsafe behaviour.
+- Keep the persistent disclaimer: "Nur für Volljährige. Augenzwinkern, kein Ratgeber. / Adults only. A wink, not a manual."
+- Content is bilingual: German first, English second.
+
+## Out of scope
+No backend, accounts, comments or user-generated content. Favorites and
+recently-viewed methods are stored only in the visitor's browser.

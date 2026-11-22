@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Blueprint 019: Schere / Scissors</title>
+  <desc id="desc">Original technical drawing of scissors used as a lever under a crown cap.</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#b9cbd4" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#c8891c"/>
+    </marker>
+  </defs>
+
+  <rect width="640" height="360" fill="#f6f1e3"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <rect x="16" y="16" width="608" height="328" fill="none" stroke="#123a5a" stroke-width="1" stroke-dasharray="8 5" opacity="0.55"/>
+
+  <!-- bottle neck + crown cap -->
+  <path d="M294 300V112Q294 104 302 102H338Q346 104 346 112V300" fill="none" stroke="#123a5a" stroke-width="2.4"/>
+  <path d="M292 84H348V102H292Z" fill="#c8891c" fill-opacity="0.22" stroke="#123a5a" stroke-width="2.4"/>
+  <path d="M300 102v7M310 102v7M320 102v7M330 102v7M340 102v7" stroke="#123a5a" stroke-width="1.4"/>
+  <path d="M300 84v-5M310 84v-5M320 84v-5M330 84v-5M340 84v-5" stroke="#123a5a" stroke-width="1.4" opacity="0.5"/>
+
+  <!-- scissors as lever -->
+  <path d="M250 150L332 96" stroke="#123a5a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M250 150L334 112" stroke="#123a5a" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="250" cy="150" r="5" fill="#f6f1e3" stroke="#123a5a" stroke-width="2.4"/>
+  <circle cx="172" cy="118" r="20" fill="none" stroke="#123a5a" stroke-width="2.4"/>
+  <circle cx="172" cy="190" r="20" fill="none" stroke="#123a5a" stroke-width="2.4"/>
+  <path d="M191 129L250 150M191 179L250 150" stroke="#123a5a" stroke-width="2.4"/>
+
+  <!-- motion + callouts -->
+  <path d="M236 126Q214 100 182 104" fill="none" stroke="#c8891c" stroke-width="2.2" marker-end="url(#arrow)"/>
+  <path d="M334 96H428" stroke="#123a5a" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="434" y="100" font-family="Source Sans 3, Arial, sans-serif" font-size="12" fill="#123a5a">KRONKORKEN / CAP</text>
+  <path d="M312 140H428" stroke="#123a5a" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="434" y="144" font-family="Source Sans 3, Arial, sans-serif" font-size="12" fill="#123a5a">HEBELKANTE / EDGE</text>
+  <path d="M152 210H264" stroke="#123a5a" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="270" y="214" font-family="Source Sans 3, Arial, sans-serif" font-size="12" fill="#123a5a">GRIFF / HANDLE</text>
+
+  <!-- title block -->
+  <rect x="392" y="266" width="216" height="58" fill="#f6f1e3" stroke="#123a5a" stroke-width="1.2"/>
+  <text x="402" y="286" font-family="Source Sans 3, Arial, sans-serif" font-size="13" font-weight="700" fill="#123a5a">FIG. 019 · SCHERE / SCISSORS</text>
+  <text x="402" y="304" font-family="Source Sans 3, Arial, sans-serif" font-size="11" fill="#123a5a">FUMMELIG / FIDDLY</text>
+  <text x="402" y="320" font-family="Source Sans 3, Arial, sans-serif" font-size="10" fill="#6f6353">SCHARFE KANTE — FINGER FREI</text>
+</svg>

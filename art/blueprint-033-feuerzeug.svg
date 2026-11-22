@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+  <title id="title">Blueprint 033: Feuerzeug / Lighter</title>
+  <desc id="desc">Original technical drawing of a lighter used as a lever under a crown cap; no flame is involved.</desc>
+  <defs>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#b9cbd4" stroke-width="0.6" opacity="0.55"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#c8891c"/>
+    </marker>
+  </defs>
+
+  <rect width="640" height="360" fill="#f6f1e3"/>
+  <rect width="640" height="360" fill="url(#grid)"/>
+  <rect x="16" y="16" width="608" height="328" fill="none" stroke="#123a5a" stroke-width="1" stroke-dasharray="8 5" opacity="0.55"/>
+
+  <!-- bottle neck + crown cap -->
+  <path d="M366 300V112Q366 104 374 102H410Q418 104 418 112V300" fill="none" stroke="#123a5a" stroke-width="2.4"/>
+  <path d="M364 84H420V102H364Z" fill="#c8891c" fill-opacity="0.22" stroke="#123a5a" stroke-width="2.4"/>
+  <path d="M372 102v7M382 102v7M392 102v7M402 102v7M412 102v7" stroke="#123a5a" stroke-width="1.4"/>
+
+  <!-- lighter as a lever: grip low-left, tip under the cap -->
+  <g transform="translate(263 168) rotate(-32)">
+    <rect x="-121" y="-26" width="242" height="52" rx="8" fill="none" stroke="#123a5a" stroke-width="2.4"/>
+    <rect x="94" y="-22" width="28" height="44" rx="3" fill="none" stroke="#123a5a" stroke-width="2.4"/>
+    <path d="M-96 -26v52M-70 -26v52" stroke="#123a5a" stroke-width="1" opacity="0.45"/>
+    <circle cx="-104" cy="0" r="4" fill="#f6f1e3" stroke="#123a5a" stroke-width="1.6"/>
+  </g>
+  <circle cx="366" cy="104" r="4" fill="#f6f1e3" stroke="#123a5a" stroke-width="2"/>
+
+  <!-- motion: lift, not ignite -->
+  <path d="M188 218Q250 152 340 118" fill="none" stroke="#c8891c" stroke-width="2.2" marker-end="url(#arrow)"/>
+
+  <!-- callouts -->
+  <path d="M420 98H492" stroke="#123a5a" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="498" y="102" font-family="Source Sans 3, Arial, sans-serif" font-size="12" fill="#123a5a">HEBELKANTE / EDGE</text>
+  <path d="M150 250H240" stroke="#123a5a" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="246" y="254" font-family="Source Sans 3, Arial, sans-serif" font-size="12" fill="#123a5a">GRIFF / HANDLE</text>
+  <path d="M228 172H120" stroke="#123a5a" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="42" y="176" font-family="Source Sans 3, Arial, sans-serif" font-size="12" fill="#123a5a">ABRUTSCHEN / SLIP</text>
+
+  <!-- title block -->
+  <rect x="392" y="266" width="216" height="62" fill="#f6f1e3" stroke="#123a5a" stroke-width="1.2"/>
+  <text x="402" y="286" font-family="Source Sans 3, Arial, sans-serif" font-size="13" font-weight="700" fill="#123a5a">FIG. 033 · FEUERZEUG / LIGHTER</text>
+  <text x="402" y="304" font-family="Source Sans 3, Arial, sans-serif" font-size="11" fill="#123a5a">FUMMELIG / FIDDLY</text>
+  <text x="402" y="320" font-family="Source Sans 3, Arial, sans-serif" font-size="10" fill="#6f6353">KANN ABRUTSCHEN — CAN SLIP</text>
+</svg>
