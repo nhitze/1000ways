@@ -3,6 +3,9 @@ name: Security
 on:
   push:
   pull_request:
+  # The deploy workflow reuses these checks so a deploy cannot drift
+  # away from the checks that ran on the same commit.
+  workflow_call:
 
 jobs:
   secrets:

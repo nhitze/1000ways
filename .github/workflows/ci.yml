@@ -3,6 +3,9 @@ name: CI
 on:
   push:
   pull_request:
+  # The generated deploy workflow reuses these checks so a deploy cannot drift
+  # away from the check that ran on the same commit.
+  workflow_call:
 
 jobs:
   site:

@@ -1,0 +1,35 @@
+name: Deploy
+
+on:
+  push:
+    branches: [main, staging]
+  workflow_dispatch:
+
+jobs:
+  ci:
+    uses: ./.github/workflows/ci.yml
+  deploy:
+    needs: [ci]
+    if: github.ref == 'refs/heads/main' || github.ref == 'refs/heads/staging'
+    runs-on: ubuntu-latest
+    environment: ${{ github.ref == 'refs/heads/main' && 'production' || 'staging' }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ask Unicornery to deploy
+        env:
+          HATCHERY_URL: ${{ vars.HATCHERY_URL }}
+          HATCHERY_PROJECT: ${{ vars.HATCHERY_PROJECT }}
+          HATCHERY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+          TARGET: ${{ github.ref == 'refs/heads/main' && 'production' || 'staging' }}
+        run: |
+          payload=$(jq -n \
+            --arg project "$HATCHERY_PROJECT" \
+            --arg environment "$TARGET" \
+            --arg sha "$GITHUB_SHA" \
+            --arg ref "$GITHUB_REF_NAME" \
+            '{project: $project, environment: $environment, sha: $sha, ref: $ref}')
+          curl --fail-with-body --silent --show-error \
+            -X POST "$HATCHERY_URL/api/deploys" \
+            -H 'Content-Type: application/json' \
+            -H "X-Hatchery-Deploy-Token: $HATCHERY_TOKEN" \
+            --data "$payload"
